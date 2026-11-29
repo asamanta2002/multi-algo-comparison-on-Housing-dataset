@@ -29,7 +29,6 @@ Random Forest performs best. The Decision Tree fits the training data perfectly 
 .
 ├── project_housing.ipynb
 ├── requirements.txt
-├── LICENSE
 └── README.md
 ```
 
@@ -65,6 +64,3 @@ California Housing (1990 US census), as distributed with Aurélien Géron's *Han
 - Feature engineering (rooms per household, bedrooms per room, etc.)
 - Save the trained pipeline with `joblib`
 
-## License
-
-MIT, see [LICENSE](LICENSE).
